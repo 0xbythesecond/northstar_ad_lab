@@ -26,7 +26,7 @@ Everything was built in an isolated **virtual machine lab** first, which is stan
 
 | Phase | Goal | Outcome |
 |---|---|---|
-| 1 – Infrastructure | Create the VM and install Windows Server | Server `NGM-DC01` ready |
+| 1 – Infrastructure | Create the VM and install Windows Server | Server `NMG-DC01` ready |
 | 2 – Active Directory | Install AD DS, promote to DC, create `NMG.com` | Working domain + DNS |
 | 3 – Organize | Department OUs, security groups, users | 4 OUs · 4 groups · 15 users |
 | 4 – Operate | Resolve ticket NMG-0047 | User transferred with no leftover access |
@@ -38,7 +38,7 @@ Everything was built in an isolated **virtual machine lab** first, which is stan
 
 | Component | Details |
 |---|---|
-| Domain controller | `NGM-DC01` – Windows Server on an Azure VM, running AD DS + DNS |
+| Domain controller | `NMG-DC01` – Windows Server on an Azure VM, running AD DS + DNS |
 | Domain / forest | `NMG.com` (single forest, single domain, single site) |
 | Organizational Units | Finance, HR, IT, Operations |
 | Security groups | Finance-Users, HR-Users, IT-Users, Operations-Users |
