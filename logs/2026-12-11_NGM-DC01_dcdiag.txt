@@ -1,0 +1,170 @@
+
+Directory Server Diagnosis
+
+Performing initial setup:
+   Trying to find home server...
+   Home Server = NGM-DC01
+   * Identified AD Forest.
+   Done gathering initial info.
+
+Doing initial required tests
+
+   Testing server: Default-First-Site-Name\NGM-DC01
+      Starting test: Connectivity
+         ......................... NGM-DC01 passed test Connectivity
+
+Doing primary tests
+
+   Testing server: Default-First-Site-Name\NGM-DC01
+      Starting test: Advertising
+         ......................... NGM-DC01 passed test Advertising
+      Starting test: FrsEvent
+         ......................... NGM-DC01 passed test FrsEvent
+      Starting test: DFSREvent
+         ......................... NGM-DC01 passed test DFSREvent
+      Starting test: SysVolCheck
+         ......................... NGM-DC01 passed test SysVolCheck
+      Starting test: KccEvent
+         A warning event occurred.  EventID: 0x80000603
+            Time Generated: 12/11/2026   00:13:37
+            Event String:
+            Active Directory Domain Services could not disable the software-based disk write cache on the following hard disk.
+         A warning event occurred.  EventID: 0x80000BEB
+            Time Generated: 12/11/2026   00:13:38
+            Event String:
+            The directory has been configured to not enforce per-attribute authorization during LDAP add operations. Warning events will be logged, but no requests will be blocked.
+         A warning event occurred.  EventID: 0x80000BEE
+            Time Generated: 12/11/2026   00:13:38
+            Event String:
+            The directory has been configured to allow implicit owner privileges when initially setting or modifying the nTSecurityDescriptor attribute during LDAP add and modify operations. Warning events will be logged, but no requests will be blocked.
+         A warning event occurred.  EventID: 0x8000087A
+            Time Generated: 12/11/2026   00:13:39
+            Event String: A Generation ID change has been detected.
+         A warning event occurred.  EventID: 0x800004C4
+            Time Generated: 12/11/2026   00:14:26
+            Event String:
+            LDAP over Secure Sockets Layer (SSL) will be unavailable at this time because the server was unable to obtain a certificate.
+         ......................... NGM-DC01 passed test KccEvent
+      Starting test: KnowsOfRoleHolders
+         ......................... NGM-DC01 passed test KnowsOfRoleHolders
+      Starting test: MachineAccount
+         ......................... NGM-DC01 passed test MachineAccount
+      Starting test: NCSecDesc
+         ......................... NGM-DC01 passed test NCSecDesc
+      Starting test: NetLogons
+         ......................... NGM-DC01 passed test NetLogons
+      Starting test: ObjectsReplicated
+         ......................... NGM-DC01 passed test ObjectsReplicated
+      Starting test: Replications
+         ......................... NGM-DC01 passed test Replications
+      Starting test: RidManager
+         ......................... NGM-DC01 passed test RidManager
+      Starting test: Services
+         ......................... NGM-DC01 passed test Services
+      Starting test: SystemLog
+         An error event occurred.  EventID: 0xC004002E
+            Time Generated: 12/11/2026   00:13:32
+            Event String: Crash dump initialization failed!
+         A warning event occurred.  EventID: 0x80040020
+            Time Generated: 12/11/2026   00:13:37
+            Event String:
+            The driver detected that the device \Device\Harddisk0\DR0 has its write cache enabled. Data corruption may occur.
+         A warning event occurred.  EventID: 0x80040020
+            Time Generated: 12/11/2026   00:13:37
+            Event String:
+            The driver detected that the device \Device\Harddisk0\DR0 has its write cache enabled. Data corruption may occur.
+         A warning event occurred.  EventID: 0x80040020
+            Time Generated: 12/11/2026   00:13:37
+            Event String:
+            The driver detected that the device \Device\Harddisk0\DR0 has its write cache enabled. Data corruption may occur.
+         A warning event occurred.  EventID: 0x000003F6
+            Time Generated: 12/11/2026   00:13:44
+            Event String:
+            Name resolution for the name _ldap._tcp.dc._msdcs.rmlzcei0wgpu3onf10jautn5pe.bx.internal.cloudapp.net. timed out after none of the configured DNS servers responded. Client PID 1448.
+         A warning event occurred.  EventID: 0x000003F6
+            Time Generated: 12/11/2026   00:13:44
+            Event String:
+            Name resolution for the name _ldap._tcp.dc._msdcs.rmlzcei0wgpu3onf10jautn5pe.bx.internal.cloudapp.net. timed out after none of the configured DNS servers responded. Client PID 1448.
+         A warning event occurred.  EventID: 0x000727AA
+            Time Generated: 12/11/2026   00:14:03
+            Event String:
+            The WinRM service failed to create the following SPNs: WSMAN/NGM-DC01.NMG.com; WSMAN/NGM-DC01.
+         A warning event occurred.  EventID: 0x0000000C
+            Time Generated: 12/11/2026   00:14:11
+            Event String:
+            Time Provider NtpClient: This machine is configured to use the domain hierarchy to determine its time source, but it is the AD PDC emulator for the domain at the root of the forest, so there is no machine above it in the domain hierarchy to use as a time source. It is recommended that you either configure a reliable time service in the root domain, or manually configure the AD PDC to synchronize with an external time source. Otherwise, this machine will function as the authoritative time source in the domain hierarchy. If an external time source is not configured or used for this computer, you may choose to disable the NtpClient.
+         A warning event occurred.  EventID: 0x00009016
+            Time Generated: 12/11/2026   00:14:26
+            Event String:
+            No suitable default server credential exists on this system. This will prevent server applications that expect to make use of the system default credentials from accepting SSL connections. An example of such an application is the directory server. Applications that manage their own credentials, such as the internet information server, are not affected by this.
+         A warning event occurred.  EventID: 0x00009016
+            Time Generated: 12/11/2026   00:14:26
+            Event String:
+            No suitable default server credential exists on this system. This will prevent server applications that expect to make use of the system default credentials from accepting SSL connections. An example of such an application is the directory server. Applications that manage their own credentials, such as the internet information server, are not affected by this.
+         A warning event occurred.  EventID: 0x00009016
+            Time Generated: 12/11/2026   00:14:27
+            Event String:
+            No suitable default server credential exists on this system. This will prevent server applications that expect to make use of the system default credentials from accepting SSL connections. An example of such an application is the directory server. Applications that manage their own credentials, such as the internet information server, are not affected by this.
+         A warning event occurred.  EventID: 0x00009016
+            Time Generated: 12/11/2026   00:14:27
+            Event String:
+            No suitable default server credential exists on this system. This will prevent server applications that expect to make use of the system default credentials from accepting SSL connections. An example of such an application is the directory server. Applications that manage their own credentials, such as the internet information server, are not affected by this.
+         A warning event occurred.  EventID: 0x00009016
+            Time Generated: 12/11/2026   00:14:27
+            Event String:
+            No suitable default server credential exists on this system. This will prevent server applications that expect to make use of the system default credentials from accepting SSL connections. An example of such an application is the directory server. Applications that manage their own credentials, such as the internet information server, are not affected by this.
+         A warning event occurred.  EventID: 0x00000090
+            Time Generated: 12/11/2026   00:14:27
+            Event String: The time service has stopped advertising as a good time source.
+         A warning event occurred.  EventID: 0x00002720
+            Time Generated: 12/11/2026   00:14:47
+            Event String:
+            The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID
+         A warning event occurred.  EventID: 0x00001796
+            Time Generated: 12/11/2026   00:15:01
+            Event String:
+            Microsoft Windows Server has detected that NTLM authentication is presently being used between clients and this server. This event occurs once per boot of the server on the first time a client uses NTLM with this server.
+         A warning event occurred.  EventID: 0x00002720
+            Time Generated: 12/11/2026   00:16:44
+            Event String:
+            The application-specific permission settings do not grant Local Activation permission for the COM Server application with CLSID
+         ......................... NGM-DC01 failed test SystemLog
+      Starting test: VerifyReferences
+         ......................... NGM-DC01 passed test VerifyReferences
+
+
+   Running partition tests on : ForestDnsZones
+      Starting test: CheckSDRefDom
+         ......................... ForestDnsZones passed test CheckSDRefDom
+      Starting test: CrossRefValidation
+         ......................... ForestDnsZones passed test CrossRefValidation
+
+   Running partition tests on : DomainDnsZones
+      Starting test: CheckSDRefDom
+         ......................... DomainDnsZones passed test CheckSDRefDom
+      Starting test: CrossRefValidation
+         ......................... DomainDnsZones passed test CrossRefValidation
+
+   Running partition tests on : Schema
+      Starting test: CheckSDRefDom
+         ......................... Schema passed test CheckSDRefDom
+      Starting test: CrossRefValidation
+         ......................... Schema passed test CrossRefValidation
+
+   Running partition tests on : Configuration
+      Starting test: CheckSDRefDom
+         ......................... Configuration passed test CheckSDRefDom
+      Starting test: CrossRefValidation
+         ......................... Configuration passed test CrossRefValidation
+
+   Running partition tests on : NMG
+      Starting test: CheckSDRefDom
+         ......................... NMG passed test CheckSDRefDom
+      Starting test: CrossRefValidation
+         ......................... NMG passed test CrossRefValidation
+
+   Running enterprise tests on : NMG.com
+      Starting test: LocatorCheck
+         ......................... NMG.com passed test LocatorCheck
+      Starting test: Intersite
+         ......................... NMG.com passed test Intersite

@@ -1,0 +1,9 @@
+# Never commit secrets or AD databases
+*.pfx
+*.pem
+*.key
+*password*
+ntds.dit
+*.rdp
+.DS_Store
+Thumbs.db
