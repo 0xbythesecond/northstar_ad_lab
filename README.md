@@ -1,5 +1,5 @@
 # Northstar Medical Group – Active Directory Build & Help Desk Lab
-![Northstar Medical Group – Active Directory Build](assets/banner.png)
+![Northstar Medical Group – Active Directory Build](banner.png)
 
 > **TL;DR:** Northstar Medical Group had 200+ employees and no central control over who could access what. I built its Active Directory foundation from scratch. That meant a domain controller, the `NMG.com` domain, department OUs, security groups and 15 users. I then resolved a real-world access ticket (NMG-0047) against it, and documented every step with screenshots.
 
