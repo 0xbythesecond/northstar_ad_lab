@@ -97,8 +97,6 @@ All four departments with consistent group names, and Jane Cooper in HR:
 
 ## 5. What I learned
 
-> 🔶 *Starter points. Edit them so they sound like you.*
-
 - OUs and security groups do different jobs: OUs **organize and apply policy**, groups **grant access**.
 - Moving a user to a new OU does **not** change their group memberships. Those have to be updated separately, or the user keeps access from their old role.
 - Comparing against a known-good user (Michelle Grant in HR) is a quick way to confirm what "correct" looks like.
@@ -120,5 +118,3 @@ All four departments with consistent group names, and Jane Cooper in HR:
 ```
 
 ---
-
-*Built as part of the TotalThreat Northstar lab series.* 🔶 *Edit or remove this line if it doesn't apply.*
