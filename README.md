@@ -32,8 +32,6 @@ Everything was built in an isolated **virtual machine lab** first, which is stan
 | 4 – Operate | Resolve ticket NMG-0047 | User transferred with no leftover access |
 | 5 – Document | Screenshots, health check, write-ups | This repository |
 
-> **Scope note:** This is a single-DC lab. In production you would run at least two domain controllers for redundancy.
-
 ## 2. What I built
 
 | Component | Details |
